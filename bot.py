@@ -1,4 +1,3 @@
-
 import os
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
@@ -22,7 +21,6 @@ async def support(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     token = os.environ.get("BOT_TOKEN")
-
     if not token:
         raise ValueError("BOT_TOKEN is missing")
 
